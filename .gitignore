@@ -1,0 +1,11 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos compactados grandes (build)
+*.zip
+*.rar
+
+# Logs
+*.log
